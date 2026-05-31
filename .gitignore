@@ -1,0 +1,29 @@
+# 用户产出
+outputs/
+disclosures/
+reviews/
+*.tmp
+~$*
+
+# 内部状态
+.omx/
+
+# 国知局抓取结果缓存
+tools/_last_result*.html
+
+# Python / Node
+tools/node_modules/
+__pycache__/
+*.py[cod]
+.pyo
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

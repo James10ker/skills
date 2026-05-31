@@ -1,0 +1,7 @@
+interface:
+  display_name: "论文综述撰写"
+  short_description: "从文献检索到结构化综述成稿"
+  brand_color: "#2563EB"
+  default_prompt: "Use $literature-review-skill to scan my papers, build a literature matrix, and draft a citation-grounded review."
+policy:
+  allow_implicit_invocation: true
