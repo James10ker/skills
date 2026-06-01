@@ -11,6 +11,8 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 
 本技能覆盖 **选题澄清** -> **资料扫描** -> **文献检索与筛选** -> **研究脉络归纳** -> **综述成稿** -> **自检修订** 的完整流程。分步指令位于 `prompts/`；执行每一步前先读取对应文件。
 
+默认交付物是 **文献综述正文或可直接进入正文的综述草稿**，不是研究计划、开题报告或写作方案。只有用户明确要求“研究计划、开题、proposal、写作计划、只要提纲/检索策略”时，才停留在计划/提纲层面。
+
 ## 触发条件
 
 在用户提到以下任务时启用：
@@ -60,8 +62,8 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 2. `Read prompts/project_scan.md`，扫描用户提供材料；Office 文件先转换为 Markdown。
 3. `Read prompts/research_question_analyzer.md`，形成研究问题、分析维度和初步分类。
 4. `Read prompts/literature_search.md`，补充检索并筛选文献；记录纳入/排除理由。
-5. `Read prompts/outline_preview.md`，输出提纲、文献矩阵和写作主线供用户确认；用户可跳过。
-6. `Read prompts/review_builder.md` 与 `prompts/style_reference.md`，撰写正文并按要求落盘。
+5. `Read prompts/outline_preview.md`，仅在需要用户确认范围或用户明确要求“先给提纲/检索策略”时输出预览；不要把预览命名为研究计划。
+6. `Read prompts/review_builder.md` 与 `prompts/style_reference.md`，撰写正文并按要求落盘；当用户说“写综述/生成综述/撰写研究现状/related work”时，必须进入本步，而不是只交付计划。
 7. `Read prompts/review_self_check.md`，内部自检后修订；不要把自检清单写进正文。
 
 ## 迭代模式
@@ -76,6 +78,7 @@ allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash
 
 ```
 □ 已读取本轮对应 prompt
+□ 用户要求写综述时，交付的是综述正文/综述草稿，而不是研究计划或开题方案
 □ 未编造不存在的文献、作者、年份、DOI、页码或结论
 □ 每个关键论断可追溯到文献或用户材料
 □ 综述不是论文摘要堆叠，而是按问题、方法、证据和争议综合
