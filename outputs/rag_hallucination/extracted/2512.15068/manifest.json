@@ -1,0 +1,105 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2512.15068.pdf",
+  "pages": 12,
+  "images": [
+    {
+      "page": 4,
+      "index": 1,
+      "path": "figures/2512.15068_p004_img01.png",
+      "width": 1482,
+      "height": 880
+    },
+    {
+      "page": 4,
+      "index": 2,
+      "path": "figures/2512.15068_p004_img02.png",
+      "width": 1482,
+      "height": 880
+    },
+    {
+      "page": 5,
+      "index": 1,
+      "path": "figures/2512.15068_p005_img01.png",
+      "width": 1482,
+      "height": 1180
+    },
+    {
+      "page": 5,
+      "index": 2,
+      "path": "figures/2512.15068_p005_img02.png",
+      "width": 1482,
+      "height": 1180
+    },
+    {
+      "page": 5,
+      "index": 3,
+      "path": "figures/2512.15068_p005_img03.png",
+      "width": 1482,
+      "height": 880
+    }
+  ],
+  "captions": [
+    {
+      "page": 4,
+      "text": "Table 1 presents the performance of the CRG ensemble at a strict 95% coverage target (α = 0.05)."
+    },
+    {
+      "page": 4,
+      "text": "Table 1: CRG performance at 95% target coverage. On synthetic data (NQ), the method achieves near-"
+    },
+    {
+      "page": 4,
+      "text": "Figure 1: Score distributions reveal the Semantic Illusion. Left: On Natural Questions (synthetic),"
+    },
+    {
+      "page": 5,
+      "text": "Figure 2: t-SNE visualizations of embedding space. Left: On Natural Questions, faithful (blue) and"
+    },
+    {
+      "page": 5,
+      "text": "Figure 3: RAGTruth confirms the pattern across multiple LLMs. Score distributions on RAGTruth"
+    },
+    {
+      "page": 6,
+      "text": "Table 2: DeBERTa-v3-large scores on HaluEval. Note the massive standard deviation in the hallucinated"
+    },
+    {
+      "page": 6,
+      "text": "Table 3: Effect of calibration set size on coverage and FPR (Natural Questions). Larger calibration sets"
+    },
+    {
+      "page": 7,
+      "text": "Table 4 compares different scoring approaches on HaluEval. The learned combiner improves AUC"
+    },
+    {
+      "page": 7,
+      "text": "Table 4: Ablation study on HaluEval. Learned weighting improves average-case metrics (AUC) but cannot"
+    },
+    {
+      "page": 7,
+      "text": "Table 5 provides detailed latency and cost metrics for production deployment. All measurements"
+    },
+    {
+      "page": 7,
+      "text": "Table 5: Compute cost comparison for hallucination detection methods. CRG provides 150× speedup over"
+    }
+  ],
+  "page_renders": [
+    "pages/2512.15068_p001.png",
+    "pages/2512.15068_p002.png",
+    "pages/2512.15068_p003.png",
+    "pages/2512.15068_p004.png",
+    "pages/2512.15068_p005.png",
+    "pages/2512.15068_p006.png",
+    "pages/2512.15068_p007.png",
+    "pages/2512.15068_p008.png",
+    "pages/2512.15068_p009.png",
+    "pages/2512.15068_p010.png",
+    "pages/2512.15068_p011.png",
+    "pages/2512.15068_p012.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

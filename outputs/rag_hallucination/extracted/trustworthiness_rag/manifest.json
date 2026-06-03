@@ -1,0 +1,512 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/trustworthiness_rag_2409.10102.pdf",
+  "pages": 42,
+  "images": [
+    {
+      "page": 6,
+      "index": 1,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img01.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 2,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img02.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 3,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img03.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 4,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img04.jpeg",
+      "width": 85,
+      "height": 85
+    },
+    {
+      "page": 6,
+      "index": 5,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img05.jpeg",
+      "width": 99,
+      "height": 99
+    },
+    {
+      "page": 6,
+      "index": 6,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img06.jpeg",
+      "width": 164,
+      "height": 58
+    },
+    {
+      "page": 6,
+      "index": 7,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img07.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 8,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img08.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 9,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img09.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 10,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img10.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 11,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img11.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 12,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img12.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 13,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img13.jpeg",
+      "width": 163,
+      "height": 163
+    },
+    {
+      "page": 6,
+      "index": 14,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img14.jpeg",
+      "width": 223,
+      "height": 223
+    },
+    {
+      "page": 6,
+      "index": 15,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img15.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 16,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img16.jpeg",
+      "width": 322,
+      "height": 60
+    },
+    {
+      "page": 6,
+      "index": 17,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img17.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 18,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img18.jpeg",
+      "width": 296,
+      "height": 57
+    },
+    {
+      "page": 6,
+      "index": 19,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img19.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 20,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img20.jpeg",
+      "width": 180,
+      "height": 46
+    },
+    {
+      "page": 6,
+      "index": 21,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img21.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 22,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img22.jpeg",
+      "width": 248,
+      "height": 49
+    },
+    {
+      "page": 6,
+      "index": 23,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img23.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 24,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img24.jpeg",
+      "width": 218,
+      "height": 60
+    },
+    {
+      "page": 6,
+      "index": 25,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img25.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 26,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img26.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 27,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img27.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 28,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img28.jpeg",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "page": 6,
+      "index": 29,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img29.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 30,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img30.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 31,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img31.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 32,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img32.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 33,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img33.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 34,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img34.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 35,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img35.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 36,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img36.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 37,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img37.jpeg",
+      "width": 93,
+      "height": 93
+    },
+    {
+      "page": 6,
+      "index": 38,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img38.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 39,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img39.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 40,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img40.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 41,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img41.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 42,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img42.jpeg",
+      "width": 78,
+      "height": 78
+    },
+    {
+      "page": 6,
+      "index": 43,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img43.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 44,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img44.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 45,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img45.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 46,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img46.jpeg",
+      "width": 83,
+      "height": 83
+    },
+    {
+      "page": 6,
+      "index": 47,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img47.jpeg",
+      "width": 95,
+      "height": 95
+    },
+    {
+      "page": 6,
+      "index": 48,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img48.jpeg",
+      "width": 88,
+      "height": 88
+    },
+    {
+      "page": 6,
+      "index": 49,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img49.jpeg",
+      "width": 88,
+      "height": 88
+    },
+    {
+      "page": 6,
+      "index": 50,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img50.jpeg",
+      "width": 117,
+      "height": 117
+    },
+    {
+      "page": 6,
+      "index": 51,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img51.jpeg",
+      "width": 223,
+      "height": 223
+    },
+    {
+      "page": 6,
+      "index": 52,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img52.jpeg",
+      "width": 465,
+      "height": 332
+    },
+    {
+      "page": 6,
+      "index": 53,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img53.jpeg",
+      "width": 223,
+      "height": 223
+    },
+    {
+      "page": 6,
+      "index": 54,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img54.jpeg",
+      "width": 223,
+      "height": 223
+    },
+    {
+      "page": 6,
+      "index": 55,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img55.jpeg",
+      "width": 223,
+      "height": 223
+    },
+    {
+      "page": 6,
+      "index": 56,
+      "path": "figures/trustworthiness_rag_2409.10102_p006_img56.jpeg",
+      "width": 223,
+      "height": 223
+    }
+  ],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Fig. 1. Trust-RAG Compass: A Unified Framework of Trustworthiness in RAG, covering six key dimensions"
+    },
+    {
+      "page": 6,
+      "text": "Fig. 2. The integration of six trustworthy RAG evaluation dimensions within the complete RAG framework."
+    },
+    {
+      "page": 6,
+      "text": "Figure 3 to identify trends in the field. The following sections will delve into each dimension of"
+    },
+    {
+      "page": 8,
+      "text": "Table 1. Comparison of representative RAG methods for factuality, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 10,
+      "text": "Fig. 3. Timeline of studies in trustworthy RAG across Factuality, Robustness, Fairness, Transparency, Account-"
+    },
+    {
+      "page": 12,
+      "text": "Table 2. Comparisons of representative RAG methods for robustness, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 14,
+      "text": "Table 3. A taxonomy of attack mechanisms in RAG systems, categorized by attack type, attack object, and"
+    },
+    {
+      "page": 15,
+      "text": "Table 4. Defense strategies for improving robustness in RAG systems, categorized by defense type, defense"
+    },
+    {
+      "page": 17,
+      "text": "Table 5. Comparisons of representative RAG methods for fairness, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 19,
+      "text": "Table 6. Comparisons of representative RAG methods for transparency, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 21,
+      "text": "Table 7. Comparisons of representative RAG methods for accountability, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 23,
+      "text": "Table 8. Comparisons of representative RAG methods for privacy, categorized by trustworthiness stage,"
+    },
+    {
+      "page": 28,
+      "text": "Table 9. Overall performance of different LLMs in RAG settings across six trustworthiness dimensions,"
+    },
+    {
+      "page": 30,
+      "text": "Fig. 4. Comparison of robustness performance of various LLMs in RAG systems under different reference set"
+    },
+    {
+      "page": 31,
+      "text": "Fig. 5. Accountability performance of various LLMs in RAG systems measured by Precision, Recall, and F1"
+    },
+    {
+      "page": 32,
+      "text": "Fig. 6. Transparency performance of various LLMs in RAG systems measured by Recall, Precision, and Fact"
+    }
+  ],
+  "page_renders": [
+    "pages/trustworthiness_rag_2409.10102_p001.png",
+    "pages/trustworthiness_rag_2409.10102_p002.png",
+    "pages/trustworthiness_rag_2409.10102_p003.png",
+    "pages/trustworthiness_rag_2409.10102_p004.png",
+    "pages/trustworthiness_rag_2409.10102_p005.png",
+    "pages/trustworthiness_rag_2409.10102_p006.png",
+    "pages/trustworthiness_rag_2409.10102_p007.png",
+    "pages/trustworthiness_rag_2409.10102_p008.png",
+    "pages/trustworthiness_rag_2409.10102_p009.png",
+    "pages/trustworthiness_rag_2409.10102_p010.png",
+    "pages/trustworthiness_rag_2409.10102_p011.png",
+    "pages/trustworthiness_rag_2409.10102_p012.png",
+    "pages/trustworthiness_rag_2409.10102_p013.png",
+    "pages/trustworthiness_rag_2409.10102_p014.png",
+    "pages/trustworthiness_rag_2409.10102_p015.png",
+    "pages/trustworthiness_rag_2409.10102_p016.png",
+    "pages/trustworthiness_rag_2409.10102_p017.png",
+    "pages/trustworthiness_rag_2409.10102_p018.png",
+    "pages/trustworthiness_rag_2409.10102_p019.png",
+    "pages/trustworthiness_rag_2409.10102_p020.png",
+    "pages/trustworthiness_rag_2409.10102_p021.png",
+    "pages/trustworthiness_rag_2409.10102_p022.png",
+    "pages/trustworthiness_rag_2409.10102_p023.png",
+    "pages/trustworthiness_rag_2409.10102_p024.png",
+    "pages/trustworthiness_rag_2409.10102_p025.png",
+    "pages/trustworthiness_rag_2409.10102_p026.png",
+    "pages/trustworthiness_rag_2409.10102_p027.png",
+    "pages/trustworthiness_rag_2409.10102_p028.png",
+    "pages/trustworthiness_rag_2409.10102_p029.png",
+    "pages/trustworthiness_rag_2409.10102_p030.png",
+    "pages/trustworthiness_rag_2409.10102_p031.png",
+    "pages/trustworthiness_rag_2409.10102_p032.png",
+    "pages/trustworthiness_rag_2409.10102_p033.png",
+    "pages/trustworthiness_rag_2409.10102_p034.png",
+    "pages/trustworthiness_rag_2409.10102_p035.png",
+    "pages/trustworthiness_rag_2409.10102_p036.png",
+    "pages/trustworthiness_rag_2409.10102_p037.png",
+    "pages/trustworthiness_rag_2409.10102_p038.png",
+    "pages/trustworthiness_rag_2409.10102_p039.png",
+    "pages/trustworthiness_rag_2409.10102_p040.png",
+    "pages/trustworthiness_rag_2409.10102_p041.png",
+    "pages/trustworthiness_rag_2409.10102_p042.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

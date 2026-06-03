@@ -1,0 +1,199 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/self_rag_2310.11511.pdf",
+  "pages": 30,
+  "images": [
+    {
+      "page": 2,
+      "index": 1,
+      "path": "figures/self_rag_2310.11511_p002_img01.png",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "page": 2,
+      "index": 2,
+      "path": "figures/self_rag_2310.11511_p002_img02.png",
+      "width": 44,
+      "height": 44
+    },
+    {
+      "page": 2,
+      "index": 3,
+      "path": "figures/self_rag_2310.11511_p002_img03.png",
+      "width": 44,
+      "height": 44
+    },
+    {
+      "page": 2,
+      "index": 4,
+      "path": "figures/self_rag_2310.11511_p002_img04.png",
+      "width": 44,
+      "height": 44
+    },
+    {
+      "page": 2,
+      "index": 5,
+      "path": "figures/self_rag_2310.11511_p002_img05.png",
+      "width": 54,
+      "height": 54
+    },
+    {
+      "page": 2,
+      "index": 6,
+      "path": "figures/self_rag_2310.11511_p002_img06.png",
+      "width": 42,
+      "height": 42
+    },
+    {
+      "page": 5,
+      "index": 1,
+      "path": "figures/self_rag_2310.11511_p005_img01.png",
+      "width": 60,
+      "height": 60
+    },
+    {
+      "page": 5,
+      "index": 2,
+      "path": "figures/self_rag_2310.11511_p005_img02.png",
+      "width": 42,
+      "height": 42
+    },
+    {
+      "page": 5,
+      "index": 3,
+      "path": "figures/self_rag_2310.11511_p005_img03.png",
+      "width": 44,
+      "height": 44
+    }
+  ],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages"
+    },
+    {
+      "page": 4,
+      "text": "Table 1: Four types of reflection tokens used in SELF-RAG. Each type uses several tokens to represent"
+    },
+    {
+      "page": 5,
+      "text": "Figure 2: SELF-RAG training examples. The left example does not require retrieval while the right"
+    },
+    {
+      "page": 8,
+      "text": "Table 2: Overall experiment results on six tasks. Bold numbers indicate the best performance among"
+    },
+    {
+      "page": 8,
+      "text": "Table 2 (top) presents the baselines without"
+    },
+    {
+      "page": 9,
+      "text": "Figure 3: Analysis on SELF-RAG: (a) Ablation studies for key components of SELF-RAG training"
+    },
+    {
+      "page": 10,
+      "text": "Figure 4: Training scale and Human analysis: (a) (b) (c) Training scale analysis shows the effect"
+    },
+    {
+      "page": 18,
+      "text": "Table 3: The generator LM M training data statistics."
+    },
+    {
+      "page": 18,
+      "text": "Figure 5: Reward prediction accuracy using GPT-4 predictions as ground-truth predictions."
+    },
+    {
+      "page": 19,
+      "text": "Table 4 show several training examples used for M training."
+    },
+    {
+      "page": 20,
+      "text": "Table 5 shows the list of the instructions used during evaluations. For"
+    },
+    {
+      "page": 21,
+      "text": "Table 6 shows examples with human evaluations on S&P and correctness of"
+    },
+    {
+      "page": 21,
+      "text": "Table 7 shows several examples predicted by our SELF-RAG (13B). The first example is the model"
+    },
+    {
+      "page": 21,
+      "text": "Table 8 shows the instructions and demonstrations for the initial retrieval token. Table 9 shows"
+    },
+    {
+      "page": 22,
+      "text": "Table 4: List of the training examples."
+    },
+    {
+      "page": 23,
+      "text": "Table 5: Full list of instructions used during zero-shot evaluations. For open-domain QA, we don’t"
+    },
+    {
+      "page": 24,
+      "text": "Table 6: Examples of human evaluation results."
+    },
+    {
+      "page": 25,
+      "text": "Table 7: Examples of outputs."
+    },
+    {
+      "page": 26,
+      "text": "Table 8: Instructions and demonstrations for Retrieve aspect given the input only."
+    },
+    {
+      "page": 27,
+      "text": "Table 9: Instructions and demonstrations for Retrieve aspect given the input, preceding generations,"
+    },
+    {
+      "page": 28,
+      "text": "Table 10: Instructions and demonstrations for"
+    },
+    {
+      "page": 29,
+      "text": "Table 11: Instructions and demonstrations for"
+    },
+    {
+      "page": 30,
+      "text": "Table 12: Instructions and demonstrations for"
+    }
+  ],
+  "page_renders": [
+    "pages/self_rag_2310.11511_p001.png",
+    "pages/self_rag_2310.11511_p002.png",
+    "pages/self_rag_2310.11511_p003.png",
+    "pages/self_rag_2310.11511_p004.png",
+    "pages/self_rag_2310.11511_p005.png",
+    "pages/self_rag_2310.11511_p006.png",
+    "pages/self_rag_2310.11511_p007.png",
+    "pages/self_rag_2310.11511_p008.png",
+    "pages/self_rag_2310.11511_p009.png",
+    "pages/self_rag_2310.11511_p010.png",
+    "pages/self_rag_2310.11511_p011.png",
+    "pages/self_rag_2310.11511_p012.png",
+    "pages/self_rag_2310.11511_p013.png",
+    "pages/self_rag_2310.11511_p014.png",
+    "pages/self_rag_2310.11511_p015.png",
+    "pages/self_rag_2310.11511_p016.png",
+    "pages/self_rag_2310.11511_p017.png",
+    "pages/self_rag_2310.11511_p018.png",
+    "pages/self_rag_2310.11511_p019.png",
+    "pages/self_rag_2310.11511_p020.png",
+    "pages/self_rag_2310.11511_p021.png",
+    "pages/self_rag_2310.11511_p022.png",
+    "pages/self_rag_2310.11511_p023.png",
+    "pages/self_rag_2310.11511_p024.png",
+    "pages/self_rag_2310.11511_p025.png",
+    "pages/self_rag_2310.11511_p026.png",
+    "pages/self_rag_2310.11511_p027.png",
+    "pages/self_rag_2310.11511_p028.png",
+    "pages/self_rag_2310.11511_p029.png",
+    "pages/self_rag_2310.11511_p030.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

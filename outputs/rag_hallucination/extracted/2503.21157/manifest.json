@@ -1,0 +1,110 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2503.21157.pdf",
+  "pages": 12,
+  "images": [
+    {
+      "page": 1,
+      "index": 1,
+      "path": "figures/2503.21157_p001_img01.png",
+      "width": 1024,
+      "height": 396
+    },
+    {
+      "page": 1,
+      "index": 2,
+      "path": "figures/2503.21157_p001_img02.png",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "page": 6,
+      "index": 1,
+      "path": "figures/2503.21157_p006_img01.png",
+      "width": 691,
+      "height": 547
+    },
+    {
+      "page": 7,
+      "index": 1,
+      "path": "figures/2503.21157_p007_img01.png",
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "page": 8,
+      "index": 1,
+      "path": "figures/2503.21157_p008_img01.png",
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "page": 9,
+      "index": 1,
+      "path": "figures/2503.21157_p009_img01.png",
+      "width": 1503,
+      "height": 1187
+    },
+    {
+      "page": 9,
+      "index": 2,
+      "path": "figures/2503.21157_p009_img02.png",
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "page": 10,
+      "index": 1,
+      "path": "figures/2503.21157_p010_img01.png",
+      "width": 2048,
+      "height": 1536
+    }
+  ],
+  "captions": [
+    {
+      "page": 1,
+      "text": "Figure 1. How Evaluation models are incorporated into a RAG system to automatically detect incorrect/hallucinated response"
+    },
+    {
+      "page": 6,
+      "text": "Figure 2. ROC curve (with AUROC values) for each Evaluation model on the FinQA dataset.​"
+    },
+    {
+      "page": 7,
+      "text": "Figure 3. ROC curve (with AUROC values) for each Evaluation model on the ELI5 dataset.​"
+    },
+    {
+      "page": 8,
+      "text": "Figure 4. ROC curve (with AUROC values) for each Evaluation model on the FinanceBench dataset.​"
+    },
+    {
+      "page": 9,
+      "text": "Figure 5. ROC curve (with AUROC values) for each Evaluation model on the PubmedQA dataset."
+    },
+    {
+      "page": 9,
+      "text": "Figure 6. ROC curve (with AUROC values) for each Evaluation model on the CovidQA dataset."
+    },
+    {
+      "page": 10,
+      "text": "Figure 7. ROC curve (with AUROC values) for each Evaluation model on the DROP dataset.​"
+    }
+  ],
+  "page_renders": [
+    "pages/2503.21157_p001.png",
+    "pages/2503.21157_p002.png",
+    "pages/2503.21157_p003.png",
+    "pages/2503.21157_p004.png",
+    "pages/2503.21157_p005.png",
+    "pages/2503.21157_p006.png",
+    "pages/2503.21157_p007.png",
+    "pages/2503.21157_p008.png",
+    "pages/2503.21157_p009.png",
+    "pages/2503.21157_p010.png",
+    "pages/2503.21157_p011.png",
+    "pages/2503.21157_p012.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

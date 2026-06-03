@@ -1,0 +1,120 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/ragtruth_2401.00396.pdf",
+  "pages": 16,
+  "images": [
+    {
+      "page": 4,
+      "index": 1,
+      "path": "figures/ragtruth_2401.00396_p004_img01.jpeg",
+      "width": 4386,
+      "height": 1127
+    },
+    {
+      "page": 14,
+      "index": 1,
+      "path": "figures/ragtruth_2401.00396_p014_img01.png",
+      "width": 2356,
+      "height": 1242
+    }
+  ],
+  "captions": [
+    {
+      "page": 1,
+      "text": "Table 1: An example of RAGTruth data from the ques-"
+    },
+    {
+      "page": 4,
+      "text": "Figure 1: Data gathering pipeline. Taking a data-to-text writing task as an example, our data gathering pipeline"
+    },
+    {
+      "page": 5,
+      "text": "Figure 2: Frequency of different types of hallucination"
+    },
+    {
+      "page": 5,
+      "text": "Table 2. Compared to existing datasets for hallu-"
+    },
+    {
+      "page": 5,
+      "text": "Table 3 illustrates that"
+    },
+    {
+      "page": 6,
+      "text": "Table 2: The basic statistics of RAGTruth. Here \"Resp.\" stands for \"Response\"."
+    },
+    {
+      "page": 6,
+      "text": "Table 3: Hallucination counts and density of models. †: We used 4-bit quantized version of Llama-2-70B-chat."
+    },
+    {
+      "page": 6,
+      "text": "Table 4: Average number of hallucinations per response"
+    },
+    {
+      "page": 6,
+      "text": "Figure 3: Heatmaps of normalized hallucination oc-"
+    },
+    {
+      "page": 7,
+      "text": "Table 5: The response-level hallucination detection performance for each baseline method across different tasks and"
+    },
+    {
+      "page": 7,
+      "text": "Table 6: The span-level detection performance for each baseline method across different tasks and different models."
+    },
+    {
+      "page": 8,
+      "text": "Table 7: Utilizing the finetuned hallucination detector to sample from two responses can significantly reduce the"
+    },
+    {
+      "page": 8,
+      "text": "Figure 4: The span-level recalls of different models on"
+    },
+    {
+      "page": 12,
+      "text": "table. EVIDENT INTRODUCTION OF BASELESS INFORMATION"
+    },
+    {
+      "page": 12,
+      "text": "Table 8: Examples of the four types of hallucinations."
+    },
+    {
+      "page": 13,
+      "text": "Table 9:"
+    },
+    {
+      "page": 14,
+      "text": "Figure 5: Annotation interface. For privacy reasons, we have masked the full names of the annotators in the"
+    },
+    {
+      "page": 15,
+      "text": "Table 10: Detailed statistical information for the labels implicit_true and due_to_null. The majority of implicit"
+    },
+    {
+      "page": 16,
+      "text": "Table 11: Prompts for detecting hallucination for the three types of tasks. In the prompt for data-to-text writing, we"
+    }
+  ],
+  "page_renders": [
+    "pages/ragtruth_2401.00396_p001.png",
+    "pages/ragtruth_2401.00396_p002.png",
+    "pages/ragtruth_2401.00396_p003.png",
+    "pages/ragtruth_2401.00396_p004.png",
+    "pages/ragtruth_2401.00396_p005.png",
+    "pages/ragtruth_2401.00396_p006.png",
+    "pages/ragtruth_2401.00396_p007.png",
+    "pages/ragtruth_2401.00396_p008.png",
+    "pages/ragtruth_2401.00396_p009.png",
+    "pages/ragtruth_2401.00396_p010.png",
+    "pages/ragtruth_2401.00396_p011.png",
+    "pages/ragtruth_2401.00396_p012.png",
+    "pages/ragtruth_2401.00396_p013.png",
+    "pages/ragtruth_2401.00396_p014.png",
+    "pages/ragtruth_2401.00396_p015.png",
+    "pages/ragtruth_2401.00396_p016.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

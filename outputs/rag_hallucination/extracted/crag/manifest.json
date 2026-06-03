@@ -1,0 +1,126 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/crag_2401.15884.pdf",
+  "pages": 16,
+  "images": [
+    {
+      "page": 1,
+      "index": 1,
+      "path": "figures/crag_2401.15884_p001_img01.jpeg",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "page": 1,
+      "index": 2,
+      "path": "figures/crag_2401.15884_p001_img02.png",
+      "width": 187,
+      "height": 255
+    },
+    {
+      "page": 4,
+      "index": 1,
+      "path": "figures/crag_2401.15884_p004_img01.png",
+      "width": 146,
+      "height": 145
+    },
+    {
+      "page": 4,
+      "index": 2,
+      "path": "figures/crag_2401.15884_p004_img02.jpeg",
+      "width": 990,
+      "height": 800
+    }
+  ],
+  "captions": [
+    {
+      "page": 1,
+      "text": "Figure 1: The examples show that a low-quality retriever"
+    },
+    {
+      "page": 3,
+      "text": "Figure 2 and Algorithm 1 present an overview"
+    },
+    {
+      "page": 4,
+      "text": "Figure 2: An overview of the proposed CRAG at inference. A retrieval evaluator is constructed to evaluate the"
+    },
+    {
+      "page": 7,
+      "text": "Table 1: Overall evaluation results on the test sets of four datasets. Results are separated based on the generation"
+    },
+    {
+      "page": 7,
+      "text": "Table 1 presents the results on four datasets. The"
+    },
+    {
+      "page": 8,
+      "text": "Table 2: Ablation study for removing each single action"
+    },
+    {
+      "page": 8,
+      "text": "Table 3: Ablation study for removing each knowledge"
+    },
+    {
+      "page": 9,
+      "text": "Table 4: Evaluation of our retrieval evaluator and"
+    },
+    {
+      "page": 9,
+      "text": "Table 3 illustrated how the performance"
+    },
+    {
+      "page": 9,
+      "text": "Figure 3: The generation performance of Self-RAG"
+    },
+    {
+      "page": 9,
+      "text": "Table 5: Comparison results between CRAG, Self-"
+    },
+    {
+      "page": 10,
+      "text": "Table 6: computational overhead assessment of RAG,"
+    },
+    {
+      "page": 14,
+      "text": "Table 7: The few-shot prompt to GPT-3.5 Turbo for"
+    },
+    {
+      "page": 14,
+      "text": "Table 8: The direct prompt to GPT-3.5 Turbo as the"
+    },
+    {
+      "page": 14,
+      "text": "Table 9: The prompt to GPT-3.5 Turbo with Chain-of-"
+    },
+    {
+      "page": 14,
+      "text": "Table 10: The few-shot prompt to GPT-3.5 Turbo as the"
+    },
+    {
+      "page": 16,
+      "text": "Table 11: Ablation study for removing only a single"
+    }
+  ],
+  "page_renders": [
+    "pages/crag_2401.15884_p001.png",
+    "pages/crag_2401.15884_p002.png",
+    "pages/crag_2401.15884_p003.png",
+    "pages/crag_2401.15884_p004.png",
+    "pages/crag_2401.15884_p005.png",
+    "pages/crag_2401.15884_p006.png",
+    "pages/crag_2401.15884_p007.png",
+    "pages/crag_2401.15884_p008.png",
+    "pages/crag_2401.15884_p009.png",
+    "pages/crag_2401.15884_p010.png",
+    "pages/crag_2401.15884_p011.png",
+    "pages/crag_2401.15884_p012.png",
+    "pages/crag_2401.15884_p013.png",
+    "pages/crag_2401.15884_p014.png",
+    "pages/crag_2401.15884_p015.png",
+    "pages/crag_2401.15884_p016.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

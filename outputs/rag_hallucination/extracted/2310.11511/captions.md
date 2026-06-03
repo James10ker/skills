@@ -1,0 +1,25 @@
+# Captions extracted from 2310.11511.pdf
+
+- Page 2: Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages
+- Page 4: Table 1: Four types of reflection tokens used in SELF-RAG. Each type uses several tokens to represent
+- Page 5: Figure 2: SELF-RAG training examples. The left example does not require retrieval while the right
+- Page 8: Table 2: Overall experiment results on six tasks. Bold numbers indicate the best performance among
+- Page 8: Table 2 (top) presents the baselines without
+- Page 9: Figure 3: Analysis on SELF-RAG: (a) Ablation studies for key components of SELF-RAG training
+- Page 10: Figure 4: Training scale and Human analysis: (a) (b) (c) Training scale analysis shows the effect
+- Page 18: Table 3: The generator LM M training data statistics.
+- Page 18: Figure 5: Reward prediction accuracy using GPT-4 predictions as ground-truth predictions.
+- Page 19: Table 4 show several training examples used for M training.
+- Page 20: Table 5 shows the list of the instructions used during evaluations. For
+- Page 21: Table 6 shows examples with human evaluations on S&P and correctness of
+- Page 21: Table 7 shows several examples predicted by our SELF-RAG (13B). The first example is the model
+- Page 21: Table 8 shows the instructions and demonstrations for the initial retrieval token. Table 9 shows
+- Page 22: Table 4: List of the training examples.
+- Page 23: Table 5: Full list of instructions used during zero-shot evaluations. For open-domain QA, we don’t
+- Page 24: Table 6: Examples of human evaluation results.
+- Page 25: Table 7: Examples of outputs.
+- Page 26: Table 8: Instructions and demonstrations for Retrieve aspect given the input only.
+- Page 27: Table 9: Instructions and demonstrations for Retrieve aspect given the input, preceding generations,
+- Page 28: Table 10: Instructions and demonstrations for
+- Page 29: Table 11: Instructions and demonstrations for
+- Page 30: Table 12: Instructions and demonstrations for

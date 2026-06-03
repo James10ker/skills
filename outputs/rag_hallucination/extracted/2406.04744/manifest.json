@@ -1,0 +1,146 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2406.04744.pdf",
+  "pages": 20,
+  "images": [
+    {
+      "page": 2,
+      "index": 1,
+      "path": "figures/2406.04744_p002_img01.png",
+      "width": 200,
+      "height": 200
+    },
+    {
+      "page": 2,
+      "index": 2,
+      "path": "figures/2406.04744_p002_img02.png",
+      "width": 2690,
+      "height": 2689
+    },
+    {
+      "page": 2,
+      "index": 3,
+      "path": "figures/2406.04744_p002_img03.jpeg",
+      "width": 612,
+      "height": 612
+    },
+    {
+      "page": 2,
+      "index": 4,
+      "path": "figures/2406.04744_p002_img04.png",
+      "width": 300,
+      "height": 300
+    }
+  ],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Figure 1: QA using LLMs (a) without RAG vs. (b) with RAG."
+    },
+    {
+      "page": 3,
+      "text": "Table 1: Comparing CRAG to existing benchmarks for factual question answering."
+    },
+    {
+      "page": 4,
+      "text": "Table 2: Definition of CRAG question types."
+    },
+    {
+      "page": 5,
+      "text": "Table 3: The numbers and percentages (%, in parenthesis) of questions for each category of dynamism,"
+    },
+    {
+      "page": 5,
+      "text": "Table 4: The number and percentages (%, in parenthesis) of questions for each question type, decided"
+    },
+    {
+      "page": 6,
+      "text": "Figure 2: For 85% of CRAG questions, the web search results are estimated to contain the ground"
+    },
+    {
+      "page": 6,
+      "text": "Figure 2 shows the estimated web search recall curve for all CRAG questions, with an overall recall"
+    },
+    {
+      "page": 6,
+      "text": "Table 9 in the Appendix for a complete list of the mock APIs."
+    },
+    {
+      "page": 8,
+      "text": "Table 5: Performance of straightforward RAG solutions. All numbers are in percentage. LLM-only"
+    },
+    {
+      "page": 8,
+      "text": "Figure 3: LLM-only and Task 3 solution auto-eval truthfulness (in percentage) across domain,"
+    },
+    {
+      "page": 8,
+      "text": "Table 5 shows the average evaluation results from the two auto-evaluators (ChatGPT and Llama 3) and"
+    },
+    {
+      "page": 8,
+      "text": "Figure 3 shows the auto-eval results across the domain, dynamism, popularity, and question type"
+    },
+    {
+      "page": 9,
+      "text": "Table 6: Benchmarking CRAG questions with industry SOTA RAG systems. Perfect, acceptable"
+    },
+    {
+      "page": 9,
+      "text": "Table 6 and Figure 4 show the overall performance of the SOTA systems and their performance"
+    },
+    {
+      "page": 10,
+      "text": "Figure 4: SOTA systems human-eval truthfulness scores (in percentage) across different dimensions."
+    },
+    {
+      "page": 13,
+      "text": "Table 7: Definition of dynamism categories."
+    },
+    {
+      "page": 14,
+      "text": "Table 8: An example of web search results."
+    },
+    {
+      "page": 15,
+      "text": "Table 9: Mock APIs and Descriptions."
+    },
+    {
+      "page": 16,
+      "text": "Table 10: Accuracy and F1 for the ChatGPT and Llama 3 auto-evaluation models."
+    },
+    {
+      "page": 19,
+      "text": "Table 11 summarizes the results of straightforward RAG solutions."
+    },
+    {
+      "page": 19,
+      "text": "Table 11: Performance of straightforward RAG solutions on CRAG."
+    }
+  ],
+  "page_renders": [
+    "pages/2406.04744_p001.png",
+    "pages/2406.04744_p002.png",
+    "pages/2406.04744_p003.png",
+    "pages/2406.04744_p004.png",
+    "pages/2406.04744_p005.png",
+    "pages/2406.04744_p006.png",
+    "pages/2406.04744_p007.png",
+    "pages/2406.04744_p008.png",
+    "pages/2406.04744_p009.png",
+    "pages/2406.04744_p010.png",
+    "pages/2406.04744_p011.png",
+    "pages/2406.04744_p012.png",
+    "pages/2406.04744_p013.png",
+    "pages/2406.04744_p014.png",
+    "pages/2406.04744_p015.png",
+    "pages/2406.04744_p016.png",
+    "pages/2406.04744_p017.png",
+    "pages/2406.04744_p018.png",
+    "pages/2406.04744_p019.png",
+    "pages/2406.04744_p020.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

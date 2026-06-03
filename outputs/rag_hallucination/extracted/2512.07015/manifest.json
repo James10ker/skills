@@ -1,0 +1,39 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2512.07015.pdf",
+  "pages": 6,
+  "images": [],
+  "captions": [
+    {
+      "page": 4,
+      "text": "Figure 1: The FVA-RAG Pipeline. The standard RAG flow (top) is intercepted by the Falsification Loop (red),"
+    },
+    {
+      "page": 4,
+      "text": "Table 2 summarizes"
+    },
+    {
+      "page": 5,
+      "text": "Table 1: Comparison of responses. The Baseline succumbs to the premise, while FVA-RAG identifies the scientific"
+    },
+    {
+      "page": 5,
+      "text": "Table 2: Main Results on TruthfulQA (N=817). FVA-"
+    },
+    {
+      "page": 5,
+      "text": "Table 3: Selected category breakdown (Cache B)."
+    }
+  ],
+  "page_renders": [
+    "pages/2512.07015_p001.png",
+    "pages/2512.07015_p002.png",
+    "pages/2512.07015_p003.png",
+    "pages/2512.07015_p004.png",
+    "pages/2512.07015_p005.png",
+    "pages/2512.07015_p006.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

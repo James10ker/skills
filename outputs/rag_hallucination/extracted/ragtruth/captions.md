@@ -1,0 +1,21 @@
+# Captions extracted from ragtruth_2401.00396.pdf
+
+- Page 1: Table 1: An example of RAGTruth data from the ques-
+- Page 4: Figure 1: Data gathering pipeline. Taking a data-to-text writing task as an example, our data gathering pipeline
+- Page 5: Figure 2: Frequency of different types of hallucination
+- Page 5: Table 2. Compared to existing datasets for hallu-
+- Page 5: Table 3 illustrates that
+- Page 6: Table 2: The basic statistics of RAGTruth. Here "Resp." stands for "Response".
+- Page 6: Table 3: Hallucination counts and density of models. †: We used 4-bit quantized version of Llama-2-70B-chat.
+- Page 6: Table 4: Average number of hallucinations per response
+- Page 6: Figure 3: Heatmaps of normalized hallucination oc-
+- Page 7: Table 5: The response-level hallucination detection performance for each baseline method across different tasks and
+- Page 7: Table 6: The span-level detection performance for each baseline method across different tasks and different models.
+- Page 8: Table 7: Utilizing the finetuned hallucination detector to sample from two responses can significantly reduce the
+- Page 8: Figure 4: The span-level recalls of different models on
+- Page 12: table. EVIDENT INTRODUCTION OF BASELESS INFORMATION
+- Page 12: Table 8: Examples of the four types of hallucinations.
+- Page 13: Table 9:
+- Page 14: Figure 5: Annotation interface. For privacy reasons, we have masked the full names of the annotators in the
+- Page 15: Table 10: Detailed statistical information for the labels implicit_true and due_to_null. The majority of implicit
+- Page 16: Table 11: Prompts for detecting hallucination for the three types of tasks. In the prompt for data-to-text writing, we

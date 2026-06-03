@@ -1,0 +1,23 @@
+# Captions extracted from 2406.04744.pdf
+
+- Page 2: Figure 1: QA using LLMs (a) without RAG vs. (b) with RAG.
+- Page 3: Table 1: Comparing CRAG to existing benchmarks for factual question answering.
+- Page 4: Table 2: Definition of CRAG question types.
+- Page 5: Table 3: The numbers and percentages (%, in parenthesis) of questions for each category of dynamism,
+- Page 5: Table 4: The number and percentages (%, in parenthesis) of questions for each question type, decided
+- Page 6: Figure 2: For 85% of CRAG questions, the web search results are estimated to contain the ground
+- Page 6: Figure 2 shows the estimated web search recall curve for all CRAG questions, with an overall recall
+- Page 6: Table 9 in the Appendix for a complete list of the mock APIs.
+- Page 8: Table 5: Performance of straightforward RAG solutions. All numbers are in percentage. LLM-only
+- Page 8: Figure 3: LLM-only and Task 3 solution auto-eval truthfulness (in percentage) across domain,
+- Page 8: Table 5 shows the average evaluation results from the two auto-evaluators (ChatGPT and Llama 3) and
+- Page 8: Figure 3 shows the auto-eval results across the domain, dynamism, popularity, and question type
+- Page 9: Table 6: Benchmarking CRAG questions with industry SOTA RAG systems. Perfect, acceptable
+- Page 9: Table 6 and Figure 4 show the overall performance of the SOTA systems and their performance
+- Page 10: Figure 4: SOTA systems human-eval truthfulness scores (in percentage) across different dimensions.
+- Page 13: Table 7: Definition of dynamism categories.
+- Page 14: Table 8: An example of web search results.
+- Page 15: Table 9: Mock APIs and Descriptions.
+- Page 16: Table 10: Accuracy and F1 for the ChatGPT and Llama 3 auto-evaluation models.
+- Page 19: Table 11 summarizes the results of straightforward RAG solutions.
+- Page 19: Table 11: Performance of straightforward RAG solutions on CRAG.

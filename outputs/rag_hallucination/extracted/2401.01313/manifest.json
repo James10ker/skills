@@ -1,0 +1,64 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2401.01313.pdf",
+  "pages": 19,
+  "images": [],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Figure 1: Taxonomy of hallucination mitigation techniques in LLMs, focusing on prevalent methods that involve model"
+    },
+    {
+      "page": 11,
+      "text": "table 1. References"
+    },
+    {
+      "page": 14,
+      "text": "Table 1: Summary of all the works related to hallucination mitigation in two categories. Here, we have divided each"
+    },
+    {
+      "page": 15,
+      "text": "Table 1 – Continued from the previous page"
+    },
+    {
+      "page": 16,
+      "text": "Table 1 – Continued from the previous page"
+    },
+    {
+      "page": 17,
+      "text": "Table 1 – Continued from the previous page"
+    },
+    {
+      "page": 18,
+      "text": "Table 1 – Continued from the previous page"
+    },
+    {
+      "page": 19,
+      "text": "Table 1 – Continued from the previous page"
+    }
+  ],
+  "page_renders": [
+    "pages/2401.01313_p001.png",
+    "pages/2401.01313_p002.png",
+    "pages/2401.01313_p003.png",
+    "pages/2401.01313_p004.png",
+    "pages/2401.01313_p005.png",
+    "pages/2401.01313_p006.png",
+    "pages/2401.01313_p007.png",
+    "pages/2401.01313_p008.png",
+    "pages/2401.01313_p009.png",
+    "pages/2401.01313_p010.png",
+    "pages/2401.01313_p011.png",
+    "pages/2401.01313_p012.png",
+    "pages/2401.01313_p013.png",
+    "pages/2401.01313_p014.png",
+    "pages/2401.01313_p015.png",
+    "pages/2401.01313_p016.png",
+    "pages/2401.01313_p017.png",
+    "pages/2401.01313_p018.png",
+    "pages/2401.01313_p019.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

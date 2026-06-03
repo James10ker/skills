@@ -1,0 +1,161 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2603.27752.pdf",
+  "pages": 11,
+  "images": [
+    {
+      "page": 3,
+      "index": 1,
+      "path": "figures/2603.27752_p003_img01.png",
+      "width": 87,
+      "height": 94
+    },
+    {
+      "page": 3,
+      "index": 2,
+      "path": "figures/2603.27752_p003_img02.jpeg",
+      "width": 263,
+      "height": 236
+    },
+    {
+      "page": 3,
+      "index": 3,
+      "path": "figures/2603.27752_p003_img03.jpeg",
+      "width": 241,
+      "height": 221
+    },
+    {
+      "page": 3,
+      "index": 4,
+      "path": "figures/2603.27752_p003_img04.jpeg",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "page": 3,
+      "index": 5,
+      "path": "figures/2603.27752_p003_img05.png",
+      "width": 96,
+      "height": 79
+    },
+    {
+      "page": 3,
+      "index": 6,
+      "path": "figures/2603.27752_p003_img06.jpeg",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "page": 3,
+      "index": 7,
+      "path": "figures/2603.27752_p003_img07.jpeg",
+      "width": 482,
+      "height": 408
+    },
+    {
+      "page": 3,
+      "index": 8,
+      "path": "figures/2603.27752_p003_img08.jpeg",
+      "width": 380,
+      "height": 326
+    },
+    {
+      "page": 3,
+      "index": 9,
+      "path": "figures/2603.27752_p003_img09.jpeg",
+      "width": 305,
+      "height": 263
+    },
+    {
+      "page": 3,
+      "index": 10,
+      "path": "figures/2603.27752_p003_img10.jpeg",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 3,
+      "index": 11,
+      "path": "figures/2603.27752_p003_img11.jpeg",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 3,
+      "index": 12,
+      "path": "figures/2603.27752_p003_img12.jpeg",
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Figure 1: Detection granularity on a motivating example."
+    },
+    {
+      "page": 3,
+      "text": "Figure 2: Overview of RT4CHART. The system decomposes 𝐴into claims, verifies them locally and globally against 𝐶, and"
+    },
+    {
+      "page": 5,
+      "text": "Table 1: Local assessment matrix for the running example"
+    },
+    {
+      "page": 5,
+      "text": "Table 2: Global verification strategy conditioned on the local"
+    },
+    {
+      "page": 7,
+      "text": "Table 3: Main answer-level hallucination detection results on"
+    },
+    {
+      "page": 7,
+      "text": "Table 4: Answer-side span localization results on RAGTruth-"
+    },
+    {
+      "page": 7,
+      "text": "Table 5: Conflict-case detection and refuting-evidence"
+    },
+    {
+      "page": 8,
+      "text": "Table 6: Effect of global verification on answer-level halluci-"
+    },
+    {
+      "page": 8,
+      "text": "Table 7: RT4CHART versus the direct span-prediction variant"
+    },
+    {
+      "page": 8,
+      "text": "Table 8: Decomposition ablation on RAGTruth-Enhance."
+    },
+    {
+      "page": 8,
+      "text": "figuration is (25, 10) with F1= 0.840, and among the high-coverage"
+    },
+    {
+      "page": 9,
+      "text": "Table 9: Chunking sensitivity on RAGTruth-Enhance under"
+    },
+    {
+      "page": 9,
+      "text": "Table 10: Cross-model robustness when swapping the decom-"
+    }
+  ],
+  "page_renders": [
+    "pages/2603.27752_p001.png",
+    "pages/2603.27752_p002.png",
+    "pages/2603.27752_p003.png",
+    "pages/2603.27752_p004.png",
+    "pages/2603.27752_p005.png",
+    "pages/2603.27752_p006.png",
+    "pages/2603.27752_p007.png",
+    "pages/2603.27752_p008.png",
+    "pages/2603.27752_p009.png",
+    "pages/2603.27752_p010.png",
+    "pages/2603.27752_p011.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/2505.18581.pdf",
+  "pages": 15,
+  "images": [
+    {
+      "page": 1,
+      "index": 1,
+      "path": "figures/2505.18581_p001_img01.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 1,
+      "index": 2,
+      "path": "figures/2505.18581_p001_img02.png",
+      "width": 1753,
+      "height": 596
+    },
+    {
+      "page": 1,
+      "index": 3,
+      "path": "figures/2505.18581_p001_img03.jpeg",
+      "width": 1724,
+      "height": 615
+    },
+    {
+      "page": 1,
+      "index": 4,
+      "path": "figures/2505.18581_p001_img04.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 1,
+      "index": 5,
+      "path": "figures/2505.18581_p001_img05.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 1,
+      "index": 6,
+      "path": "figures/2505.18581_p001_img06.png",
+      "width": 1753,
+      "height": 595
+    },
+    {
+      "page": 1,
+      "index": 7,
+      "path": "figures/2505.18581_p001_img07.png",
+      "width": 1753,
+      "height": 595
+    },
+    {
+      "page": 1,
+      "index": 8,
+      "path": "figures/2505.18581_p001_img08.png",
+      "width": 1753,
+      "height": 595
+    },
+    {
+      "page": 1,
+      "index": 9,
+      "path": "figures/2505.18581_p001_img09.jpeg",
+      "width": 1696,
+      "height": 615
+    },
+    {
+      "page": 1,
+      "index": 10,
+      "path": "figures/2505.18581_p001_img10.png",
+      "width": 1753,
+      "height": 596
+    },
+    {
+      "page": 1,
+      "index": 11,
+      "path": "figures/2505.18581_p001_img11.png",
+      "width": 1753,
+      "height": 596
+    },
+    {
+      "page": 4,
+      "index": 1,
+      "path": "figures/2505.18581_p004_img01.png",
+      "width": 652,
+      "height": 833
+    },
+    {
+      "page": 4,
+      "index": 2,
+      "path": "figures/2505.18581_p004_img02.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "page": 4,
+      "index": 3,
+      "path": "figures/2505.18581_p004_img03.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "page": 4,
+      "index": 4,
+      "path": "figures/2505.18581_p004_img04.png",
+      "width": 1121,
+      "height": 1284
+    },
+    {
+      "page": 4,
+      "index": 5,
+      "path": "figures/2505.18581_p004_img05.png",
+      "width": 826,
+      "height": 274
+    },
+    {
+      "page": 4,
+      "index": 6,
+      "path": "figures/2505.18581_p004_img06.jpeg",
+      "width": 815,
+      "height": 284
+    },
+    {
+      "page": 4,
+      "index": 7,
+      "path": "figures/2505.18581_p004_img07.png",
+      "width": 1121,
+      "height": 1283
+    },
+    {
+      "page": 4,
+      "index": 8,
+      "path": "figures/2505.18581_p004_img08.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 4,
+      "index": 9,
+      "path": "figures/2505.18581_p004_img09.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "page": 4,
+      "index": 10,
+      "path": "figures/2505.18581_p004_img10.png",
+      "width": 57,
+      "height": 57
+    },
+    {
+      "page": 4,
+      "index": 11,
+      "path": "figures/2505.18581_p004_img11.png",
+      "width": 41,
+      "height": 38
+    },
+    {
+      "page": 4,
+      "index": 12,
+      "path": "figures/2505.18581_p004_img12.png",
+      "width": 813,
+      "height": 833
+    },
+    {
+      "page": 4,
+      "index": 13,
+      "path": "figures/2505.18581_p004_img13.png",
+      "width": 142,
+      "height": 98
+    },
+    {
+      "page": 4,
+      "index": 14,
+      "path": "figures/2505.18581_p004_img14.png",
+      "width": 299,
+      "height": 299
+    },
+    {
+      "page": 4,
+      "index": 15,
+      "path": "figures/2505.18581_p004_img15.png",
+      "width": 262,
+      "height": 262
+    },
+    {
+      "page": 4,
+      "index": 16,
+      "path": "figures/2505.18581_p004_img16.png",
+      "width": 570,
+      "height": 793
+    },
+    {
+      "page": 4,
+      "index": 17,
+      "path": "figures/2505.18581_p004_img17.png",
+      "width": 688,
+      "height": 516
+    },
+    {
+      "page": 4,
+      "index": 18,
+      "path": "figures/2505.18581_p004_img18.png",
+      "width": 688,
+      "height": 517
+    },
+    {
+      "page": 4,
+      "index": 19,
+      "path": "figures/2505.18581_p004_img19.jpeg",
+      "width": 644,
+      "height": 543
+    },
+    {
+      "page": 4,
+      "index": 20,
+      "path": "figures/2505.18581_p004_img20.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 4,
+      "index": 21,
+      "path": "figures/2505.18581_p004_img21.png",
+      "width": 688,
+      "height": 517
+    },
+    {
+      "page": 4,
+      "index": 22,
+      "path": "figures/2505.18581_p004_img22.png",
+      "width": 688,
+      "height": 517
+    },
+    {
+      "page": 4,
+      "index": 23,
+      "path": "figures/2505.18581_p004_img23.png",
+      "width": 1012,
+      "height": 145
+    },
+    {
+      "page": 4,
+      "index": 24,
+      "path": "figures/2505.18581_p004_img24.png",
+      "width": 688,
+      "height": 517
+    },
+    {
+      "page": 4,
+      "index": 25,
+      "path": "figures/2505.18581_p004_img25.jpeg",
+      "width": 660,
+      "height": 486
+    },
+    {
+      "page": 4,
+      "index": 26,
+      "path": "figures/2505.18581_p004_img26.png",
+      "width": 298,
+      "height": 299
+    },
+    {
+      "page": 4,
+      "index": 27,
+      "path": "figures/2505.18581_p004_img27.png",
+      "width": 262,
+      "height": 262
+    },
+    {
+      "page": 4,
+      "index": 28,
+      "path": "figures/2505.18581_p004_img28.png",
+      "width": 272,
+      "height": 272
+    },
+    {
+      "page": 4,
+      "index": 29,
+      "path": "figures/2505.18581_p004_img29.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "page": 4,
+      "index": 30,
+      "path": "figures/2505.18581_p004_img30.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "page": 4,
+      "index": 31,
+      "path": "figures/2505.18581_p004_img31.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 4,
+      "index": 32,
+      "path": "figures/2505.18581_p004_img32.jpeg",
+      "width": 730,
+      "height": 192
+    },
+    {
+      "page": 4,
+      "index": 33,
+      "path": "figures/2505.18581_p004_img33.png",
+      "width": 1011,
+      "height": 142
+    },
+    {
+      "page": 4,
+      "index": 34,
+      "path": "figures/2505.18581_p004_img34.jpeg",
+      "width": 733,
+      "height": 191
+    },
+    {
+      "page": 4,
+      "index": 35,
+      "path": "figures/2505.18581_p004_img35.png",
+      "width": 826,
+      "height": 431
+    },
+    {
+      "page": 4,
+      "index": 36,
+      "path": "figures/2505.18581_p004_img36.jpeg",
+      "width": 759,
+      "height": 416
+    },
+    {
+      "page": 4,
+      "index": 37,
+      "path": "figures/2505.18581_p004_img37.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "page": 8,
+      "index": 1,
+      "path": "figures/2505.18581_p008_img01.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 8,
+      "index": 2,
+      "path": "figures/2505.18581_p008_img02.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 14,
+      "index": 1,
+      "path": "figures/2505.18581_p014_img01.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 14,
+      "index": 2,
+      "path": "figures/2505.18581_p014_img02.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 15,
+      "index": 1,
+      "path": "figures/2505.18581_p015_img01.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "page": 15,
+      "index": 2,
+      "path": "figures/2505.18581_p015_img02.png",
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "captions": [
+    {
+      "page": 1,
+      "text": "Figure 1: Demonstration of Hallucination in Retrieval-"
+    },
+    {
+      "page": 4,
+      "text": "Figure 2: An overview of our Debate-Augmented RAG (DRAG) framework. It iteratively refines the retrieval"
+    },
+    {
+      "page": 6,
+      "text": "Table 1: The overall evaluation results of DRAG and other baselines on six benchmarks. Blue marks the best-per-"
+    },
+    {
+      "page": 6,
+      "text": "Table 2 shows that increasing the Retrieval Debate"
+    },
+    {
+      "page": 7,
+      "text": "Table 2: Model performance with respect to the iteration"
+    },
+    {
+      "page": 7,
+      "text": "Table 3: The average number of debate rounds and the"
+    },
+    {
+      "page": 7,
+      "text": "Table 4: Comparison of performance with and without"
+    },
+    {
+      "page": 7,
+      "text": "Figure 3, this case study illustrates how multi-agent"
+    },
+    {
+      "page": 8,
+      "text": "Figure 3: Case study of the response debate."
+    },
+    {
+      "page": 8,
+      "text": "Table 5: Ablation study for key components of DRAG on six benchmarks. Blue marks the best-performing method,"
+    },
+    {
+      "page": 8,
+      "text": "Figure 4: Average LLM and Retriever calls for DRAG"
+    },
+    {
+      "page": 13,
+      "text": "Table 6 shows the detailed performance metrics"
+    },
+    {
+      "page": 13,
+      "text": "Figure 5, and the error case in the Response Debate"
+    },
+    {
+      "page": 14,
+      "text": "Table 6: The detailed performance metrics of DRAG across six datasets under different debate round settings in the"
+    },
+    {
+      "page": 14,
+      "text": "Figure 5: Case study of the Retrieval Debate."
+    },
+    {
+      "page": 15,
+      "text": "Figure 6: Error Case of the Response Debate."
+    }
+  ],
+  "page_renders": [
+    "pages/2505.18581_p001.png",
+    "pages/2505.18581_p002.png",
+    "pages/2505.18581_p003.png",
+    "pages/2505.18581_p004.png",
+    "pages/2505.18581_p005.png",
+    "pages/2505.18581_p006.png",
+    "pages/2505.18581_p007.png",
+    "pages/2505.18581_p008.png",
+    "pages/2505.18581_p009.png",
+    "pages/2505.18581_p010.png",
+    "pages/2505.18581_p011.png",
+    "pages/2505.18581_p012.png",
+    "pages/2505.18581_p013.png",
+    "pages/2505.18581_p014.png",
+    "pages/2505.18581_p015.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}

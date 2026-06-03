@@ -1,0 +1,121 @@
+{
+  "input": "/root/agent/skill/outputs/rag_hallucination/papers/rag_survey_2312.10997.pdf",
+  "pages": 21,
+  "images": [
+    {
+      "page": 2,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p002_img01.png",
+      "width": 2665,
+      "height": 1916
+    },
+    {
+      "page": 3,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p003_img01.png",
+      "width": 1871,
+      "height": 1105
+    },
+    {
+      "page": 4,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p004_img01.png",
+      "width": 1920,
+      "height": 1168
+    },
+    {
+      "page": 7,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p007_img01.png",
+      "width": 1652,
+      "height": 965
+    },
+    {
+      "page": 11,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p011_img01.png",
+      "width": 2100,
+      "height": 925
+    },
+    {
+      "page": 16,
+      "index": 1,
+      "path": "figures/rag_survey_2312.10997_p016_img01.png",
+      "width": 1875,
+      "height": 1153
+    }
+  ],
+  "captions": [
+    {
+      "page": 2,
+      "text": "Fig. 1. Technology tree of RAG research. The stages of involving RAG mainly include pre-training, fine-tuning, and inference. With the emergence of LLMs,"
+    },
+    {
+      "page": 3,
+      "text": "Fig. 2. A representative instance of the RAG process applied to question answering. It mainly consists of 3 steps. 1) Indexing. Documents are split into chunks,"
+    },
+    {
+      "page": 4,
+      "text": "Fig. 3. Comparison between the three paradigms of RAG. (Left) Naive RAG mainly consists of three parts: indexing, retrieval and generation. (Middle)"
+    },
+    {
+      "page": 6,
+      "text": "TABLE I SUMMARY OF RAG METHODS"
+    },
+    {
+      "page": 7,
+      "text": "Fig. 4. RAG compared with other model optimization methods in the aspects of “External Knowledge Required” and “Model Adaption Required”. Prompt"
+    },
+    {
+      "page": 8,
+      "text": "Table I. B. Indexing Optimization"
+    },
+    {
+      "page": 11,
+      "text": "Fig. 5. In addition to the most common once retrieval, RAG also includes three types of retrieval augmentation processes. (left) Iterative retrieval involves"
+    },
+    {
+      "page": 13,
+      "text": "TABLE II DOWNSTREAM TASKS AND DATASETS OF RAG"
+    },
+    {
+      "page": 14,
+      "text": "TABLE III SUMMARY OF METRICS APPLICABLE FOR EVALUATION ASPECTS OF RAG"
+    },
+    {
+      "page": 15,
+      "text": "TABLE IV SUMMARY OF EVALUATION FRAMEWORKS"
+    },
+    {
+      "page": 16,
+      "text": "Fig. 6. Summary of RAG ecosystem"
+    }
+  ],
+  "page_renders": [
+    "pages/rag_survey_2312.10997_p001.png",
+    "pages/rag_survey_2312.10997_p002.png",
+    "pages/rag_survey_2312.10997_p003.png",
+    "pages/rag_survey_2312.10997_p004.png",
+    "pages/rag_survey_2312.10997_p005.png",
+    "pages/rag_survey_2312.10997_p006.png",
+    "pages/rag_survey_2312.10997_p007.png",
+    "pages/rag_survey_2312.10997_p008.png",
+    "pages/rag_survey_2312.10997_p009.png",
+    "pages/rag_survey_2312.10997_p010.png",
+    "pages/rag_survey_2312.10997_p011.png",
+    "pages/rag_survey_2312.10997_p012.png",
+    "pages/rag_survey_2312.10997_p013.png",
+    "pages/rag_survey_2312.10997_p014.png",
+    "pages/rag_survey_2312.10997_p015.png",
+    "pages/rag_survey_2312.10997_p016.png",
+    "pages/rag_survey_2312.10997_p017.png",
+    "pages/rag_survey_2312.10997_p018.png",
+    "pages/rag_survey_2312.10997_p019.png",
+    "pages/rag_survey_2312.10997_p020.png",
+    "pages/rag_survey_2312.10997_p021.png"
+  ],
+  "notes": [
+    "Use extracted images as reading aids.",
+    "For final reviews, prefer redrawn/original figures with proper attribution."
+  ]
+}
