@@ -8,6 +8,28 @@
 - 优先权威来源：Google Scholar、Semantic Scholar、PubMed、IEEE Xplore、ACM DL、Springer、ScienceDirect、arXiv、CNKI、万方等。
 - 使用滚雪球法：从高质量综述、经典论文和最新论文的参考文献/被引文献扩展。
 
+## 参考综述复现检索
+
+当用户要求“按参考综述”“按计划书”“一比一合成”“AIEd 综述复现”时，不采用泛泛的最新论文检索策略，而是优先复现参考综述的数据来源和检索范围。
+
+默认参考综述为 *Two Decades of Artificial Intelligence in Education: Contributors, Collaborations, Research Topics, Challenges, and Future Directions*。其来源与范围为：
+
+- Web of Science (WoS)
+- Scopus
+- Education Resources Information Center (ERIC)
+- International Conference on Artificial Intelligence in Education (ICAIED)
+- International Journal of Artificial Intelligence in Education (IJAIED)
+- 时间范围：2000-2019
+- 文献类型：英文研究文章与会议论文
+
+执行要求：
+
+1. 先尝试按 WoS、Scopus、ERIC、ICAIED、IJAIED 的来源逻辑查找文章。
+2. 若当前环境无法访问 WoS、Scopus 或 ERIC，必须记录“无法访问/无权限”，并用公开可访问来源近似复现。
+3. 不得声称已经完整检索 WoS、Scopus 或 ERIC，除非确实访问并获得结果。
+4. 保留每个来源的检索记录，便于最后和参考综述对比。
+5. 只做文章爬取、筛选和元数据统计；不做参考论文图表内容分析。
+
 ## 无本地材料：联网自搜模式
 
 当用户没有提供论文 PDF、BibTeX 或文献目录时，Agent 应主动联网检索，不要停下来要求用户先准备材料。
@@ -54,7 +76,5 @@
 |------|------|------|---------|----------|----------|------|
 
 可访问性填写：全文可读、仅摘要、题录可见、待核验。
-
-若后续需要论文图表抽取，候选文献表中优先补充可直接下载的 PDF URL。优先级为：开放 PDF > 官方论文页可下载 PDF > 仅摘要页 > 题录线索。没有开放 PDF 的文献不要承诺能抽取原图，只能用于文字综述或手工检索线索。
 
 若无法联网或数据库不可访问，明确说明限制，并基于用户材料继续写作。
